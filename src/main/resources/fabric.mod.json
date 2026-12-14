@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "duelfocus",
+  "version": "${version}",
+  "name": "DuelFocus",
+  "description": "Ukrywa wszystkich graczy oprocz wybranego (tylko u Ciebie).",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.duelfocus.DuelFocus"] },
+  "mixins": ["duelfocus.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
